@@ -1,6 +1,10 @@
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=aoyagiis&label=onlookers_✧&style=plastic&color=blue" </p>
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=jhmyaro1c0u18xmutf9nljjx5&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=ff0000&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=jhmyaro1c0u18xmutf9nljjx5&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=ff0000&bar_color_cover=false">
+  </a>
+</p>
 
 <p align="center"> <img src="https://i.postimg.cc/QtkXHWxK/tamon.png" width="300" />
 
