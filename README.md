@@ -1,4 +1,4 @@
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=aoyagiis&label=onlookers_✧&style=plastic&color=blue" </p>
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=aoyagiis&label=girlfriends_✧&style=plastic&color=red" </p>
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=jhmyaro1c0u18xmutf9nljjx5&redirect=true">
