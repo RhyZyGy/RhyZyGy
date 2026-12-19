@@ -2,6 +2,6 @@
 
 <img src="https://i.postimg.cc/QtkXHWxK/tamon.png" width="300" />
 
-[![](https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=4000&pause=1000&color=F70000&random=true&width=435&lines=YOU'RE+FALLING+IN+LOVE+WITH+ME%2C+C'MON!;IT'S+MY+STYLE%2C+FACE+OFF!;F%2FACE'S+SEXY+%26+WILD%2C+FUKUHARA+TAMON!;%E2%99%A1%E2%81%A0+TAMON+IS+A+GOD!+%E2%99%A1)](https://git.io/typing-svg)
+[![](https://readme-typing-svg.demolab.com?font=Nanum+Pen+Script&size=50&duration=4000&pause=1000&color=F70000&random=true&width=800&height=80&lines=YOU'RE+FALLING+IN+LOVE+WITH+ME%2C+C'MON!;IT'S+MY+STYLE%2C+FACE+OFF!;F%2FACE'S+SEXY+%26+WILD%2C+FUKUHARA+TAMON!;%E2%99%A1%E2%81%A0+TAMON+IS+A+GOD!+%E2%99%A1)](https://git.io/typing-svg)
 
 i'll edit this soon idgaf
