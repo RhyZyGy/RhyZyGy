@@ -10,4 +10,4 @@
 
   [![](https://readme-typing-svg.demolab.com?font=Nanum+Pen+Script&size=40&duration=4000&pause=2500&color=F70000&center=true&random=true&width=800&height=65&lines=YOU'RE+FALLING+IN+LOVE+WITH+ME%2C+C'MON!;IT'S+MY+STYLE%2C+FACE+OFF!;F%2FACE'S+SEXY+%26+WILD%2C+FUKUHARA+TAMON!;%E2%99%A1%E2%81%A0+TAMON+IS+A+GOD!+%E2%99%A1)](https://git.io/typing-svg)
 
-i'll edit this soon idgaf
+<p align="center"> <img src="https://i.postimg.cc/yYGjXmqd/tamouri.gif" />
