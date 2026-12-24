@@ -12,7 +12,7 @@
 
   <div align="center">
 
-##### [sp](https://ryomako.straw.page)ㅤㅤㅤㅤ[prns](https://pronouns.cc/@shiguang)ㅤㅤㅤㅤ[ata](https://unlove.atabook.org)
+##### [spg](https://ryomako.straw.page)ㅤㅤㅤㅤ[prns](https://pronouns.cc/@shiguang)ㅤㅤㅤㅤ[ata](https://unlove.atabook.org)
 
 </div>
 ‎
